@@ -1,0 +1,85 @@
+
+.damage-page {
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+.damage-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+
+.damage-header p {
+  color: #666;
+}
+
+.damage-section {
+  margin-bottom: 25px;
+  padding: 20px;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.damage-page form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.damage-page input,
+.damage-page select,
+.damage-page textarea {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 11px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font: inherit;
+}
+
+.damage-page button {
+  padding: 11px 15px;
+  background: #347a45;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.damage-page button:hover {
+  background: #286237;
+}
+
+.damage-table-wrapper {
+  overflow-x: auto;
+}
+
+.damage-page table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.damage-page th,
+.damage-page td {
+  padding: 12px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+.damage-page th {
+  background: #eaf3ec;
+}
+
+.damage-page .damage-delete-button {
+  background: #c0392b;
+}

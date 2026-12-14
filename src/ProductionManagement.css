@@ -1,0 +1,85 @@
+
+.production-page {
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+.production-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+
+.production-header p {
+  color: #666;
+}
+
+.production-section {
+  margin-bottom: 25px;
+  padding: 20px;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.production-page form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.production-page input,
+.production-page select,
+.production-page textarea {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 11px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font: inherit;
+}
+
+.production-page button {
+  padding: 11px 15px;
+  background: #347a45;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.production-page button:hover {
+  background: #286237;
+}
+
+.production-table-wrapper {
+  overflow-x: auto;
+}
+
+.production-page table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.production-page th,
+.production-page td {
+  padding: 12px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+.production-page th {
+  background: #eaf3ec;
+}
+
+.production-page .production-delete-button {
+  background: #c0392b;
+}

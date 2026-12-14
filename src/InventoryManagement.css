@@ -1,0 +1,83 @@
+
+.inventory-page {
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+.inventory-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+
+.inventory-header p {
+  color: #666;
+}
+
+.inventory-section {
+  margin-bottom: 25px;
+  padding: 20px;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.inventory-page form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.inventory-page input {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 11px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font: inherit;
+}
+
+.inventory-page button {
+  padding: 11px 15px;
+  background: #347a45;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.inventory-page button:hover {
+  background: #286237;
+}
+
+.inventory-table-wrapper {
+  overflow-x: auto;
+}
+
+.inventory-page table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.inventory-page th,
+.inventory-page td {
+  padding: 12px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+.inventory-page th {
+  background: #eaf3ec;
+}
+
+.inventory-page .inventory-delete-button {
+  background: #c0392b;
+}

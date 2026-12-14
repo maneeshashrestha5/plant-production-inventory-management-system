@@ -1,0 +1,84 @@
+
+.plant-page {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+.plant-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+
+.plant-header p {
+  color: #666;
+}
+
+.plant-section {
+  margin-bottom: 25px;
+  padding: 20px;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.plant-page form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.plant-page input,
+.plant-page select {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 11px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font: inherit;
+}
+
+.plant-page button {
+  padding: 11px 15px;
+  background: #347a45;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.plant-page button:hover {
+  background: #286237;
+}
+
+.plant-table-wrapper {
+  overflow-x: auto;
+}
+
+.plant-page table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.plant-page th,
+.plant-page td {
+  padding: 12px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+.plant-page th {
+  background: #eaf3ec;
+}
+
+.plant-page .delete-button {
+  background: #c0392b;
+}
